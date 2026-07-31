@@ -9,6 +9,9 @@ venv/
 # Generated artifacts
 output/
 
+# Local working notes
+notes/
+
 # Large / regenerable document assets (download locally)
 docs/*.pdf
 docs/*.txt
