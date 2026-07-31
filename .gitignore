@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+.pytest_cache/
+
+# Generated artifacts
+output/
+
+# Large / regenerable document assets (download locally)
+docs/*.pdf
+docs/*.txt
+docs/sample_pages/
+docs/*.meta.json
+# Keep docs/2026-15181.xml in repo (small; optional cross-check source)
